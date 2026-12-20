@@ -1,0 +1,61 @@
+{
+  "users": [
+    {
+      "id": 2,
+      "name": "Вика",
+      "username": "vika_dice",
+      "email": "vika.dice@yandex.ru"
+    },
+    {
+      "id": 2,
+      "name": "Лиза",
+      "username": "liza_play",
+      "email": "liza.play@mail.ru"
+    },
+    {
+      "id": 5,
+      "name": "",
+      "username": "no_name",
+      "email": "не почта"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "userId": 9,
+      "title": "Мафия",
+      "body": "Пост от пользователя, которого нет"
+    },
+    {
+      "id": 2,
+      "title": "Уно",
+      "body": "Забыли указать автора"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "title": "Дженга",
+      "body": "Нормальный пост"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "title": "Твистер",
+      "body": "Второй пост с тем же id"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 40,
+      "userId": 1,
+      "text": "Комментарий к посту, которого нет"
+    },
+    {
+      "id": 2,
+      "postId": "3",
+      "userId": 1,
+      "text": "postId записан строкой, а не числом"
+    }
+  ]
+}
